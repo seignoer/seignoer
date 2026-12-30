@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Seignoer
 
-<!--
-**seignoer/seignoer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer, A Seiglabs Project
 
-Here are some ideas to get you started:
+> I don't fix bugs. I negotiate with them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Apps
+
+- **[Gradience v0.10.2](https://seignoer.github.io/gradience/)** — graphics editor
+- **[My Bustanul Muhibbin v1.0.0](https://seignoer.github.io/my-bustanul-muhibbin/)** — majelis sholawat companion
+
+## Links
+
+- [Website](https://seignoer.github.io)
+- [YouTube](https://youtube.com/@seignoer)
+- [Telegram](https://seignoer.s.gy/telegram)
+- [Discord](https://seignoer.s.gy/discord)
+- [Buy Me a Coffee](https://seignoer.s.gy/)
