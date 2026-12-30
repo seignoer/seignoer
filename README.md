@@ -1,10 +1,6 @@
 # Hi, I'm Seignoer
 
-Android developer, A Seiglabs Project
-
-**Independent Creator** - *Ideas Into Creation.*
-
-Gaming | Modding | Coding | Developing
+Independent Creator, A Seiglabs Project
 
 > I don't fix bugs. I negotiate with them.
 
