@@ -2,6 +2,10 @@
 
 Android developer, A Seiglabs Project
 
+**Independent Creator** - *Ideas Into Creation.*
+
+Gaming | Modding | Coding | Developing
+
 > I don't fix bugs. I negotiate with them.
 
 ## Apps
