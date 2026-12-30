@@ -6,8 +6,8 @@ Android developer, A Seiglabs Project
 
 ## Apps
 
-- **[Gradience v0.10.2](https://seignoer.github.io/gradience/)** — graphics editor
-- **[My Bustanul Muhibbin v1.0.0](https://seignoer.github.io/my-bustanul-muhibbin/)** — majelis sholawat companion
+- **[Gradience v0.10.2](https://seignoer.github.io/gradience/)** - graphics editor
+- **[My Bustanul Muhibbin v1.0.0](https://seignoer.github.io/my-bustanul-muhibbin/)** - majelis sholawat companion
 
 ## Links
 
